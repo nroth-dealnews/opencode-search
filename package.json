@@ -1,0 +1,30 @@
+{
+  "name": "opencode-search",
+  "version": "0.1.0",
+  "description": "Unified search tool for OpenCode across Web, GitHub, and Code",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --format esm --target bun",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "search",
+    "searxng",
+    "github",
+    "grep"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "latest",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/node": "latest"
+  }
+}
